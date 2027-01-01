@@ -7,14 +7,16 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.harshcodes17.repline"
     },
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#111112",
         "foregroundImage": "./assets/android-icon-foreground.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.harshcodes17.repline"
     },
     "web": {
       "favicon": "./assets/favicon.png",
@@ -43,6 +45,16 @@
       ]
     ],
     "scheme": "repline",
-    "backgroundColor": "#111112"
+    "backgroundColor": "#111112",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "172a7f8d-e1f6-4fbc-9b2c-36f33239e3e8"
+      }
+    }
   }
 }
